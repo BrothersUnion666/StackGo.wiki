@@ -1,4 +1,4 @@
-Welcome to the StackGo wiki!
+该wiki主要用于记录前后端学习进度!!!
 ## 前端
 <details>
 <summary>
@@ -6,8 +6,8 @@ Welcome to the StackGo wiki!
 </summary>
 <pre>
 <code>
-* 进度一
-* 进度二
+* 进度大纲1
+* 进度大纲2
 </code></pre>
 </details>
 <details>
@@ -17,8 +17,8 @@ Welcome to the StackGo wiki!
 </summary>
 <pre>
 <code>
-* 进度一
-* 进度二
+* 进度大纲1
+* 进度大纲2
 </code></pre>
 </details>
 
@@ -30,7 +30,8 @@ Welcome to the StackGo wiki!
 </summary>
 <pre>
 <code>
-* [查看进度](https://github.com/BrothersUnion666/StackGo/wiki/%E4%BB%98%E5%B0%8F%E7%A3%8A)
+* 进度大纲1
+* 进度大纲2
 </code></pre>
 </details>
 <details>
@@ -40,7 +41,7 @@ Welcome to the StackGo wiki!
 </summary>
 <pre>
 <code>
-* 查看进度
-* 
+* 进度大纲1
+* 进度大纲2
 </code></pre>
 </details>
