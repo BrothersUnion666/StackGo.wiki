@@ -41,7 +41,7 @@ Welcome to the StackGo wiki!
 </summary>
 <pre>
 <code>
-* 进度一
-* 进度二
+* 查看进度
+* https://github.com/BrothersUnion666/StackGo/wiki/%E4%BB%98%E5%B0%8F%E7%A3%8A
 </code></pre>
 </details>
